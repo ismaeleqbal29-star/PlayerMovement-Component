@@ -12,16 +12,29 @@ public class Movement : MonoBehaviour
     [SerializeField] private float jumpPower = 5f;
     private Vector2 desiredMovement;
     private bool onGround;
+    public void SetSpeed(float speed)
+    {
+        this.speed = speed;
+    }
+
+    public void SetJump(float jumpPower)
+    {
+        this.jumpPower = jumpPower;
+    }
 
     private void OnEnable()
     {
         move.action.performed += Move;
         move.action.canceled += Move;
         jump.action.performed += Jump;
+        move.action.Enable();
+        jump.action.Enable();
     }
 
     private void OnDisable()
     {
+        move.action.Disable();
+        jump.action.Disable();
         move.action.performed -= Move;
         move.action.canceled -= Move;
         jump.action.performed -= Jump;
