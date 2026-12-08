@@ -1,7 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.InputSystem;
-
 public class Movement : MonoBehaviour
 {
     [SerializeField] private InputActionReference move;
