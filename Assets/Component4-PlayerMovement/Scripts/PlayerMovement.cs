@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 
-
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private InputActionReference move;
@@ -39,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
     private void Move(InputAction.CallbackContext context)
     {
         direction = context.ReadValue<Vector2>();
+        //Debug.Log($"move{context.ReadValue<Vector2>()}");
     }
 
     private void FixedUpdate()
