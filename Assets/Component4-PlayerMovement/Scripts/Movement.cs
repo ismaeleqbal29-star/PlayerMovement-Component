@@ -49,10 +49,12 @@ public class Movement : MonoBehaviour
         body.AddForce(difference * acceleration * body.mass);
     }
 
-    private void OnColliderEnter2D(Collision2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
+        Debug.Log("collide");
         if (collision.collider.CompareTag("Ground"))
         {
+            Debug.Log("ground");
             onGround = true;
         }
     }
