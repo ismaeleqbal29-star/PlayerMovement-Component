@@ -97,3 +97,16 @@ Last thing to do is make it so that when the player hits the ground, onGround is
         }
     }
 ```
+
+Finally, to aid another script, we add a `SetJump()` method and a `SetSpeed()` which allows us to change the speed and jump height of the player which is activated through a Unity Event from a different script, but it isn't needed for basic movement:
+```.cs
+ public void SetSpeed(float speed)
+    {
+        this.speed = speed;
+    }
+
+    public void SetJump(float jumpPower)
+    {
+        this.jumpPower = jumpPower;
+    }
+```
