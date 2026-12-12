@@ -43,7 +43,6 @@ public class Movement : MonoBehaviour
     {
         desiredMovement = context.ReadValue<Vector2>() * speed;
         //Debug.Log($"move{context.ReadValue<Vector2>()}");
-
     }
     private void Jump(InputAction.CallbackContext context)
     {
