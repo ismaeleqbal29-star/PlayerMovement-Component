@@ -76,7 +76,7 @@ Finally, to aid another script, we add a `SetJump()` method and a `SetSpeed()` w
         this.jumpPower = jumpPower;
     }
 ```
-[Note]
+>[!Note]
 here is all of the variables and fields that are needed as well, all of which are mentioned above:
 
 ```.cs
@@ -91,10 +91,10 @@ here is all of the variables and fields that are needed as well, all of which ar
 ```
 
 ## How to use?
-Attach the script to the Player and then fill out the necessary fields, like putting the correct input actions in the correct places and putting values for speed, acceleration and jump power and referencing the rigidbody. The only other thing is to tag the floor with a `Ground tag` so that the jump works.
+Attach the script to the Player and then fill out the necessary fields, like putting the correct input actions in the correct places and putting values for speed, acceleration and jump power and referencing the rigidbody. The only other thing is to tag the floor with a `Ground tag` so that the jump works. ![Movement_in_Inspector](Movement_in_Inspector.png)
 
 ## How to Expand?
 This script could be expanded by adding features for game feel like coyote time, input buffer and sprinting. Things like this could enhance this script nicely, but it does what it needs to which is move the player in as simple a way as possible.
 
-[Note]
+>[!Note]
 See InDepthDoc for more info on the code itself.
